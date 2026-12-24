@@ -3,7 +3,7 @@
 
 > [!NOTE]
 > **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-10 · 提交数 — · **千界花园 I1 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 把「AI/文献提议掺杂或配比 → 编译成可核对约束 → 匹配随机零模型对照 → 多种子判 null → null 入 H9 登记」做成材料领域的通用流水线。本仓只产出协议、零模型工具与判据；性能核对外协或公开数据。
 
@@ -48,7 +48,7 @@ python3 tools/zero_model.py --base '{"W":0.5,"Nb":0.5}' --pool Ta,Mo,Cr --n 5 --
 
 | 项目 | 关系 |
 |---|---|
-| [garden-null-registry](https://github.com/yimeng2026/garden-null-registry) | null 结果输出 |
-| [garden-memristor](https://github.com/yimeng2026/garden-memristor) | 统计方法学 |
+| [garden-null-registry](https://github.com/YIMENGLAOSHI/garden-null-registry) | null 结果输出 |
+| [garden-memristor](https://github.com/YIMENGLAOSHI/garden-memristor) | 统计方法学 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
